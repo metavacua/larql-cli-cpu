@@ -53,7 +53,7 @@ jobs:
         run: python -m pip install --quiet 'tree-sitter==0.26.0' 'tree-sitter-rust==0.24.2' 'ast-grep-cli==0.42.1'
       # Soufflé is not in Ubuntu's archive, so it comes from the nixos-26.05
       # binary cache (pinned channel), nothing is compiled on the runner.
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - name: Test the gate itself (a gate that cannot fail, or passes vacuously, is worse than none)
         shell: bash
         run: |
